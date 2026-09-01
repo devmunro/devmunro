@@ -1,6 +1,6 @@
 <div align="center">
 
-# David Munro
+# David
 
 ### Software Engineer · Instructor · Mentor
 
