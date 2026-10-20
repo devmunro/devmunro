@@ -4,7 +4,7 @@
 
 ### Software Engineer · Instructor · Mentor
 
-**Building useful software. Teaching clearly. Helping developers grow.**
+**I build practical software and help developers grow.**
 
 </div>
 
@@ -12,71 +12,29 @@
 
 ## About Me
 
-I build practical web tools and turn complex technical ideas into software that is clear, maintainable and easy to use.
+I build web and mobile products that solve practical problems and keep their code understandable and maintainable.
 
-I currently work as a **Software Engineer at HighForce Agency** and as an **Instructor and Content Developer at MSIT**.
-
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <h3>🧩 Build</h3>
-      <p>Clean, practical software designed to solve real problems.</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🎓 Teach</h3>
-      <p>Hands-on lessons that make difficult concepts approachable.</p>
-    </td>
-    <td width="33%" align="center">
-      <h3>🚀 Mentor</h3>
-      <p>Helping developers strengthen their skills and confidence.</p>
-    </td>
-  </tr>
-</table>
-
----
+I work as a **Software Engineer at [HighForce Agency](https://highforce.agency/)** and as an **Instructor and Content Developer at MSIT**.
 
 ## Technologies
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-171717?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=node.js&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Flask-171717?style=for-the-badge&logo=flask&logoColor=FFFFFF" alt="Flask" />
-  <img src="https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-</p>
+- **Languages:** JavaScript, TypeScript, Python
+- **Web and mobile:** React, Next.js, Astro, React Native, Expo, FastAPI, Flask
+- **Cloud and data:** AWS (CDK, Lambda, DynamoDB), MongoDB, Supabase, Stripe, Cloudflare Workers
+- **Tools:** Node.js, Git, GitHub Actions
 
----
+## Featured Projects
 
-## Student Repositories
+- 🥾 **[Pathify](https://github.com/devmunro/pathify)** — a hiking app for exploring trails, planning routes and recording GPS tracks, built with React Native, Expo, FastAPI and MongoDB.
+- ⌚ **[Velora](https://github.com/devmunro/velora-watch-storefront)** · [live storefront](https://velora-storefront.highforce.workers.dev/) — an Astro and TypeScript commerce app with Supabase, Cloudflare Workers and Stripe Checkout in test mode.
+- 📈 **[PulseWatch](https://github.com/devmunro/pulsewatch)** · [live dashboard](https://d1kd92no8bklbu.cloudfront.net/) — a serverless monitoring dashboard built with Next.js, TypeScript, Python, AWS Lambda and DynamoDB.
 
-Practical repositories created to help learners understand concepts by building and experimenting.
+## Teaching Repositories
 
-| Repository | Focus |
-| --- | --- |
-| [**Introduction to Flask**](https://github.com/devmunro/intro-to-flask) | Flask setup, routes, dynamic routes and HTML templates |
-| [**RAG Workshop**](https://github.com/devmunro/rag-workshop) | Retrieval-augmented generation concepts and practical Python workflows |
+Hands-on examples and workshops for learning by building.
 
----
-
-## Other Work
-
-🦦 [**OtterPocket**](https://github.com/devmunro/otterpocket) is a small React state-management utility with selectors, helpful update methods and optional persistence.
-
----
-
-## What Drives My Work
-
-> Create tools people can understand, teach concepts people can apply, and leave code easier to maintain than it was before.
-
-- Approachable developer tools
-- Clean and maintainable architecture
-- Practical, project-based education
-- Testing and thoughtful developer experience
-- Helping developers become confident problem-solvers
-
----
+- [**Introduction to Flask**](https://github.com/devmunro/intro-to-flask) — setup, routes and templates.
+- [**RAG Workshop**](https://github.com/devmunro/rag-workshop) — retrieval-augmented generation concepts and Python workflows.
 
 ## GitHub Activity
 
