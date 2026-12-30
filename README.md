@@ -1,60 +1,42 @@
-<div align="center">
+# David Munro
 
-# David
+**Software & AI Engineer · Technical Trainer · Lead Content Developer**
 
-### Software Engineer · Instructor · Mentor
+I build and test practical web and mobile products, and help students develop the skills to build reliable software themselves.
 
-**I build practical software and help developers grow.**
+Based near Darlington, UK. Open to UK-remote software engineering and technical training opportunities, North East roles, and clearly scoped freelance development through [High Force Agency](https://highforce.agency/).
 
-</div>
+## Featured engineering work
 
----
+| Project | What it demonstrates |
+| --- | --- |
+| **[PulseWatch](https://github.com/devmunro/pulsewatch)** · [Dashboard](https://d1kd92no8bklbu.cloudfront.net/) | Serverless website monitoring: Next.js, TypeScript, Python AWS Lambda, DynamoDB, Cognito and incident history. Playwright, pytest and GitHub Actions checks. |
+| **[Velora](https://github.com/devmunro/velora-watch-storefront)** · [Storefront demo](https://velora-storefront.highforce.workers.dev/) | Accessible commerce journeys, Supabase/PostgreSQL, role-based administration, transactional stock reservations and signed Stripe webhooks. Payments are in test mode. |
+| **[Pathify](https://github.com/devmunro/pathify)** | Mobile trail exploration, route planning and GPS recording with React Native, Expo, FastAPI and MongoDB. |
+| **[RAG Workshop](https://github.com/devmunro/rag-workshop)** | A teaching project covering document-grounded Python AI workflows, source attribution, missing-answer handling and safe environment configuration. |
 
-## About Me
+## Technical training and leadership
 
-I build web and mobile products that solve practical problems and keep their code understandable and maintainable.
+As a Lead Content Developer and technical mentor at Masterschool, I've taught 500+ learners and mentored 100+ students. I develop and deliver practical learning materials across:
 
-I work as a **Software Engineer at [HighForce Agency](https://highforce.agency/)** and as an **Instructor and Content Developer at MSIT**.
+- Python, JavaScript, web development and software engineering fundamentals
+- AI engineering, retrieval-augmented generation, agent workflows and evaluation
+- QA and automated testing, including pytest, Selenium, Postman and CI/CD
 
-## Technologies
+[Introduction to Flask](https://github.com/devmunro/intro-to-flask) is another example of a hands-on teaching repository.
 
-- **Languages:** JavaScript, TypeScript, Python
-- **Web and mobile:** React, Next.js, Astro, React Native, Expo, FastAPI, Flask
-- **Cloud and data:** AWS (CDK, Lambda, DynamoDB), MongoDB, Supabase, Stripe, Cloudflare Workers
-- **Tools:** Node.js, Git, GitHub Actions
+## Engineering toolbox
 
-## Featured Projects
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Frontend and mobile:** React, Next.js, Astro, React Native, Expo
+- **Backend and data:** FastAPI, Flask, Node.js, PostgreSQL/Supabase, MongoDB
+- **Cloud and delivery:** AWS CDK, Lambda, DynamoDB, Cloudflare Workers, GitHub Actions
+- **Quality:** Playwright, pytest, API testing, accessible responsive interfaces, clear technical documentation
 
-- 🥾 **[Pathify](https://github.com/devmunro/pathify)** — a hiking app for exploring trails, planning routes and recording GPS tracks, built with React Native, Expo, FastAPI and MongoDB.
-- ⌚ **[Velora](https://github.com/devmunro/velora-watch-storefront)** · [live storefront](https://velora-storefront.highforce.workers.dev/) — an Astro and TypeScript commerce app with Supabase, Cloudflare Workers and Stripe Checkout in test mode.
-- 📈 **[PulseWatch](https://github.com/devmunro/pulsewatch)** · [live dashboard](https://d1kd92no8bklbu.cloudfront.net/) — a serverless monitoring dashboard built with Next.js, TypeScript, Python, AWS Lambda and DynamoDB.
+I focus on readable code, small verifiable changes, secure defaults and clear documentation.
 
-## Teaching Repositories
-
-Hands-on examples and workshops for learning by building.
-
-- [**Introduction to Flask**](https://github.com/devmunro/intro-to-flask) — setup, routes and templates.
-- [**RAG Workshop**](https://github.com/devmunro/rag-workshop) — retrieval-augmented generation concepts and Python workflows.
-
-## GitHub Activity
-
-<p align="center">
-  <img
-    width="100%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=devmunro&theme=github_dark"
-    alt="David Munro's GitHub activity"
-  />
-</p>
+## GitHub activity
 
 <p align="center">
-  <img
-    width="48%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=devmunro&theme=github_dark"
-    alt="Repositories by language"
-  />
-  <img
-    width="48%"
-    src="https://streak-stats.demolab.com?user=devmunro&theme=github-dark-blue&hide_border=true"
-    alt="David Munro's GitHub streak"
-  />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=devmunro&theme=github_dark" alt="David Munro's GitHub activity" />
 </p>
