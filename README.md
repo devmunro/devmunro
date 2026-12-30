@@ -1,3 +1,5 @@
+![David Munro — Software & AI Engineer, Technical Trainer and Lead Content Developer](assets/profile-banner.svg)
+
 # David Munro
 
 **Software & AI Engineer · Technical Trainer · Lead Content Developer**
@@ -7,6 +9,11 @@ I build and test practical web and mobile products, and help students develop th
 Based near Darlington, UK. Open to UK-remote software engineering and technical training opportunities, North East roles, and clearly scoped freelance development through [High Force Agency](https://highforce.agency/).
 
 ## Featured engineering work
+
+<p align="center">
+  <a href="https://github.com/devmunro/pulsewatch"><img width="48%" src="https://raw.githubusercontent.com/devmunro/pulsewatch/main/docs/images/pulsewatch-dashboard.png" alt="PulseWatch dashboard showing website status and incident history" /></a>
+  <a href="https://github.com/devmunro/velora-watch-storefront"><img width="48%" src="https://raw.githubusercontent.com/devmunro/velora-watch-storefront/main/docs/screenshots/homepage.png" alt="Velora commerce demo storefront" /></a>
+</p>
 
 | Project | What it demonstrates |
 | --- | --- |
