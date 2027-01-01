@@ -19,6 +19,8 @@ Based near Darlington, UK. Open to UK-remote software engineering and technical 
 | --- | --- |
 | **[PulseWatch](https://github.com/devmunro/pulsewatch)** · [Dashboard](https://d1kd92no8bklbu.cloudfront.net/) | Serverless website monitoring: Next.js, TypeScript, Python AWS Lambda, DynamoDB, Cognito and incident history. Playwright, pytest and GitHub Actions checks. |
 | **[Velora](https://github.com/devmunro/velora-watch-storefront)** · [Storefront demo](https://velora-storefront.highforce.workers.dev/) | Accessible commerce journeys, Supabase/PostgreSQL, role-based administration, transactional stock reservations and signed Stripe webhooks. Payments are in test mode. |
+| **[Inventor AI](https://github.com/devmunro/inventor-ai)** · [Live studio](https://devmunro.github.io/inventor-ai/) | Responsive technical concept editor with a dimensioned blueprint canvas, parametric models, component views, engineering-format exports and optional server-side Gemini integration. Live demo uses clearly labelled local samples. |
+| **[VicePilot AI](https://github.com/devmunro/vicepilot-ai)** · [Live companion](https://devmunro.github.io/vicepilot-ai/) | Console-first companion prototype: interactive community map, accessible location filters, screenshot references, challenge tracking and grounded search. Community data is attributed and not represented as official verification. |
 | **[Pathify](https://github.com/devmunro/pathify)** | Mobile trail exploration, route planning and GPS recording with React Native, Expo, FastAPI and MongoDB. |
 | **[RAG Workshop](https://github.com/devmunro/rag-workshop)** | A teaching project covering document-grounded Python AI workflows, source attribution, missing-answer handling and safe environment configuration. |
 
